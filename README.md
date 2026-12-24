@@ -22,6 +22,14 @@ interface, and phone ↔ projector features.
 Built with AI-assisted development (vibe coding): I designed the product, chose every feature and tested
 it on real devices; an AI assistant wrote most of the code.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/discover.jpg" alt="Discover: offline catalogue with filters" width="260"/>
+  &nbsp;
+  <img src="docs/screenshots/title.jpg" alt="Title details: IMDb rating, cast, trailer, watchlist" width="260"/>
+</p>
+
 ## Features
 
 **Discover**

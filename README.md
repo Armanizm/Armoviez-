@@ -49,12 +49,12 @@ it on real devices; an AI assistant wrote most of the code.
 
 ## Download
 
-Get the latest APK from [Releases](https://github.com/Armanizm/Armoviez-/releases/latest):
-
-| Device | File |
+| Device | Download |
 |---|---|
-| Most phones (64-bit) | `Armoviez-arm64-v8a.apk` |
-| Projectors, TV boxes, older devices (32-bit) | `Armoviez-armeabi-v7a.apk` |
+| Most phones (64-bit) | [Armoviez-arm64-v8a.apk](https://github.com/Armanizm/Armoviez-/raw/main/apk/Armoviez-arm64-v8a.apk) |
+| Projectors, TV boxes, older devices (32-bit) | [Armoviez-armeabi-v7a.apk](https://github.com/Armanizm/Armoviez-/raw/main/apk/Armoviez-armeabi-v7a.apk) |
+
+Release notes are in [Releases](https://github.com/Armanizm/Armoviez-/releases).
 
 Requires Android 8.0 or newer. Armoviez ships with no content: you add your own extensions.
 
